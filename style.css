@@ -1,0 +1,80 @@
+body{
+    background-color: #212024;
+    color: #f0f0f0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.card{
+    background-color: #3e3c44;
+    box-shadow: #101011 0px 0px 15px;
+    width: 400px;
+    border-radius: 20px;
+    padding-bottom: 30px;
+    overflow: hidden;
+    text-align: center;
+
+}
+
+.foto_perfil{
+    border-radius: 50%;
+    margin-top: -60px;
+    height: 120px;
+    text-align: center;
+    border-color: #3e3c44 10px;
+    animation: girar 5s linear infinite;
+}
+
+.banner{
+    background: linear-gradient(#ff7300,#ffbb00);
+    height: 120px;
+}
+
+.links{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+.links a{
+    text-align: center;
+    color: #f0f0f0;
+    background-color: #ffbb00;
+    padding: 10px;
+    border-radius: 20px;
+    transition: 0.5s;
+    text-decoration: none;
+    font-family: "Rubik Wet Paint", system-ui;
+}
+
+.links a:hover{
+    background-color: #ff7300;
+    transform: scale(1.025);
+}
+
+h1{
+    font-family: "Rubik Wet Paint", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+p{
+    padding: 20px;
+    font-family: "Roboto", sans-serif;
+}
+
+.video iframe{
+    display: flex;
+    aspect-ratio: 16/9;
+    text-align: center;
+    border-radius: 20px;
+}
+
+@keyframes girar {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
